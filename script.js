@@ -140,7 +140,7 @@ letter.onclick=function(e){
     // MULAI MUSIK SAAT SURAT BESAR
     music.volume = 0;
 
-    music.currentTime = 25.16;
+    music.currentTime = 0;
     
     music.play().then(()=>{
 
